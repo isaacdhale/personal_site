@@ -21,11 +21,48 @@ title: "Isaac Hale's Research"
 
 
 
+<i><p style="text-align:center">Percentage of Nominated Non-incumbent U.S. Senate Candidates with Prior Elected Experience, 1950–2024</p></i>
+
+![](Senate_Amateurs.png)
+
+<p style="text-align:center"><b>The Rise of Amateur Candidate Pipelines and Declining Value of Candidate Experience in U.S. Senate Primaries, 1980–2024<br> With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University), Byengseon Bae (Claremont Graduate University), Edward Headington (Claremont Graduate University), <a href="https://sites.google.com/view/michaelheseltine/home"> Michael Heseltine </a> (University of Oxford), & Evan Lieber (Occidental College) </b></p>
+
+<i><p style="text-align:center">\(\star\) <a href=" https://doi.org/10.1111/lsq.70096"><b>Manuscript Published in <i>Legislative Studies Quarterly</i> (2026)</b></a> \(\star\) <a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
+
+</i>
+<br>
+<i>Abstract</i>: Given the increasing nationalization of elections, research on U.S. electoral competition has shifted to emphasize same-party competition rather than general elections. Much of this work, especially arguments that electoral amateurs are increasingly likely to win party nominations, focuses almost exclusively on U.S. House elections, leaving the more competitive U.S. Senate largely outside systematic inquiry. In this manuscript, we address this gap by introducing new data covering all candidates who filed to run for the U.S. Senate from 1980 to 2024, including primary contestants and candidates who later withdrew. We provide three descriptive findings. First, inexperienced candidates increasingly enter Senate primaries, especially Republican ones, while the number of experienced candidates remains stable. Second, congruent with the House, candidate quality declines as a predictor of primary success and is now statistically insignificant in both parties. Third, we rule out fundraising convergence and call for further research on mechanisms shaping the declining value of candidate experience.
+
+<br>
+<br>
+
+
+
+
+<i><p style="text-align:center"> Estimated Relationships of the Generic Ballot, Presidential Approval, and Median Seat
+Partisanship with Election Outcomes</p></i>
+
+![](2026_forecast.png)
+
+<p style="text-align:center"><b>Forecasting a Democratic Resurgence? Partisan Accountability in the 2026 U.S. Midterm Elections<br> 
+With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University), Byengseon Bae (independent scholar), & Edward Headington (Claremont Graduate University) </b></p>
+
+<i><p style="text-align:center">\(\star\) <a href="https://doi.org/10.1017/S1049096526103011"><b>Manuscript Published in <i>PS: Political Science & Politics</i> (2026)</b></a> \(\star\) <a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
+
+</i>
+<br>
+<i>Abstract</i>: This article forecasts the 2026 U.S. midterm elections, building on the model developed by Algara et al. (2025) to predict the seats won by the president’s party from the generic ballot, net presidential approval, midterm status, and the partisanship of the median seat at stake. First, we update our time series of presidential approval and the generic ballot through 2026, showing that the two evaluations remain distinct and diverge sharply this cycle. We validate the model with 34 rolling-origin forecasts per chamber using only pre-election information. Second, we forecast that Republicans are highly likely to lose the U.S. House, winning 196 seats [95% PI: 160, 221] with a 10% probability of retaining control at their 3-point generic ballot deficit. Third, our model forecasts Republicans narrowly holding the U.S. Senate with 51 seats [95% PI: 42, 61] and a 55% probability of control, reflecting an unusually favorable Senate class, although alternative specifications forecast a Democratic majority. Lastly, we measure how the House lines redrawn for 2026 shift partisan terrain, an effect our historically estimated model only partially absorbs, and show that the new maps could decide a close national contest but would not overturn the current House forecast.
+
+<br>
+<br>
+
+
 <i><p style="text-align:center"> Heterogeneous Treatment Effects of Interest Group Positions by Partisanship</p></i>
 
 ![](interest_group_positions_margins_pid3.png)
 
-<p style="text-align:center"><b>Interest Group Influence on Preferences for New Voting Rights Legislation in a Polarized Environment<br> with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University <br> <b>&</b> <a href="https://simmonsdj.com/">Daniel J. Simmons</a>, Assistant Professor of Political Science, University of Wisconsin-Eau Claire</b></p>
+<p style="text-align:center"><b>Interest Group Influence on Preferences for New Voting Rights Legislation in a Polarized Environment<br> 
+With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University) <b>&</b> <a href="https://simmonsdj.com/">Daniel J. Simmons</a> (University of Wisconsin-Eau Claire)</b></p>
 
 <i><p style="text-align:center">\(\star\) <a href="https://doi.org/10.1080/00344893.2025.2488523"><b>Manuscript Published in the <i>Representation</i> (2025)</b></a> \(\star\) <a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 
@@ -42,7 +79,7 @@ title: "Isaac Hale's Research"
 
 ![](fig5_participation_RR.png)
 
-<p style="text-align:center"><b>Race, Partisanship, and Democratic Politics: The Role of Racial Attitudes in Motivating White Americans’ Electoral Participation<br>  with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University<br></b></p>
+<p style="text-align:center"><b>Race, Partisanship, and Democratic Politics: The Role of Racial Attitudes in Motivating White Americans’ Electoral Participation<br> With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University) </b></p>
 
 <i><p style="text-align:center">\(\star\) <a href="https://doi.org/10.1017/rep.2023.16"><b>Manuscript Published in the <i>Journal of Race, Ethnicity, and Politics</i> (2023)</b></a> \(\star\) <a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 
@@ -74,7 +111,7 @@ title: "Isaac Hale's Research"
 
 ![](covid_deaths_2020_map.PNG)
 
-<p style="text-align:center"><b>Nail in the Coffin or Lifeline? Evaluating the Electoral Impact of COVID-19 on President Trump in the 2020 Election<br> with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University <br> <a href="https://www.sharifamlani.com/home"> Sharif Amlani</a>, PhD candidate, Political Science,  University of California, Davis</b> <br> <a href="https://www.committee100.org/staff/sam-collitt/"> Samuel Collitt </a><b> , Researcher, Committee of 100</b> <br>  <b>&</b> <a href="https://www.sarakazemian.com/home">Sara Kazemian</a>, <b> PhD candidate, Political Science,  University of California, Davis</b></p>
+<p style="text-align:center"><b>Nail in the Coffin or Lifeline? Evaluating the Electoral Impact of COVID-19 on President Trump in the 2020 Election<br> With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University), <a href="https://www.sharifamlani.com/home"> Sharif Amlani</a>,  <a href="https://www.committee100.org/staff/sam-collitt/"> Samuel Collitt </a>, & <a href="https://www.sarakazemian.com/home">Sara Kazemian</a> (PhD candidates, UC Davis)<b> </p>
 
 <i><p style="text-align:center">\(\star\) <a href="https://doi.org/10.1007/s11109-022-09826-x"><b>Manuscript Published in <i>Political Behavior</i> (2022)</b></a> \(\star\) <a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 
@@ -91,7 +128,8 @@ title: "Isaac Hale's Research"
 
 ![](GA_Figure_1.png)
 
-<p style="text-align:center"><b>Do Voters Balance Partisan Control of the Federal Government During the Partisan Era? Assessing the Case of the 2021 Georgia U.S. Senate Runoffs<br> with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University  <br> &  <a href="https://www.corystruthers.com/">Cory Struthers</a>, Assistant Professor of Public Administration and Policy, University of Georgia</b></p>
+<p style="text-align:center"><b>Do Voters Balance Partisan Control of the Federal Government During the Partisan Era? Assessing the Case of the 2021 Georgia U.S. Senate Runoffs<br> 
+With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University) & <a href="https://www.corystruthers.com/">Cory Struthers</a>  (University of Georgia)</b></p>
 
 <i><p style="text-align:center">\(\star\) <a href="https://doi.org/10.1177%2F1532673X211070819"><b>Manuscript Published in <i>American Politics Research</i> (2022)</b></a> \(\star\)<a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 
@@ -127,7 +165,8 @@ title: "Isaac Hale's Research"
 
 ![](scatterplots_RR_2018.png)
   
-<p style="text-align:center"><b>Racial attitudes & political cross-pressures in nationalized elections: The case of the Republican coalition in the Trump era <br> with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University</b></p>
+<p style="text-align:center"><b>Racial attitudes & political cross-pressures in nationalized elections: The case of the Republican coalition in the Trump era <br>
+With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University) </b></p>
 
 <i><p style="text-align:center">\(\star\) <a href="https://www.sciencedirect.com/science/article/pii/S0261379420300901">Manuscript Published in Electoral Studies (2020)</a> \(\star\)<a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 
@@ -189,7 +228,8 @@ title: "Isaac Hale's Research"
 
 ![](candidate_stimuli_placements_lines.png)
   
-<p style="text-align:center"><b>The Distorting Effects of Racial Animus on Proximity Voting in the 2016 Elections <br> with <a href="https://calgara.github.io">Carlos Algara</a>, Assistant Professor of Political Science, Claremont Graduate University</b></p>
+<p style="text-align:center"><b>The Distorting Effects of Racial Animus on Proximity Voting in the 2016 Elections <br> 
+With <a href="https://calgara.github.io">Carlos Algara</a> (Claremont Graduate University) </b></p>
 
 <i><p style="text-align:center">\(\star\)<a href="https://doi.org/10.1016/j.electstud.2019.02.001">Manuscript Published in Electoral Studies (2019)</a> \(\star\)<a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p>
 
@@ -207,7 +247,7 @@ title: "Isaac Hale's Research"
 
 ![](top2_b.PNG)
 
-<p style="text-align:center"><b>Some General Consequences of California's Top-Two Primary System <br> with <a href="https://ps.ucdavis.edu/people/bhighton">Benjamin Highton</a>, Professor of Political Science, University of California, Davis  <br> & <a href="https://ps.ucdavis.edu/people/huckfeld">Robert Huckfeldt</a>, Distinguished Professor of Political Science, University of California, Davis </b></p>
+<p style="text-align:center"><b>Some General Consequences of California's Top-Two Primary System <br> With <a href="https://ps.ucdavis.edu/people/bhighton">Benjamin Highton</a> (University of California, Davis) & <a href="https://ps.ucdavis.edu/people/huckfeld">Robert Huckfeldt</a>, (University of California, Davis) </b></p>
 
 <i><p style="text-align:center">\(\star\)<a href="https://escholarship.org/uc/item/5zt6b4r1">Manuscript Published in the California Journal of Politics and Policy (2016)</a> \(\star\)<a href="mailto:halei@oxy.edu">Manuscript Data Materials</a></p></i>
 

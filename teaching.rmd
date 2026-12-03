@@ -19,7 +19,7 @@ title: "Isaac Hale's Teaching"
 <br>
 In my years as a graduate and undergraduate student, I benefited from teachers whose pedagogical ingenuity and intellectual curiosity pushed me to excel. As an assistant professor, lecturer, and associate instructor, I have sought to similarly inspire undergraduate students to realize their full academic potential. At Occidental College and UC Davis, I have had the privilege to teach undergraduate courses in American politics, comparative politics, and research methods as the instructor of record. In 2019, I was honored to receive the Marvin Zetterbaum Award for Excellence in Graduate Student Instruction from the UC Davis Department of Political Science.
 
-Below you will find links containing syllabi, teaching evaluations, and (where applicable) sample code for courses I have instructed.<br><br>
+Below you will find links containing syllabi and teaching evaluations for courses I have instructed.<br><br>
 
 # Assistant Professor (Occidental College)
 
@@ -311,7 +311,6 @@ Below you will find links containing syllabi, teaching evaluations, and (where a
   <ul>
   <li><a href="syllabi/TA_pol_051_2018.pdf">Syllabus (Bradford Jones)</a></li>
   <li><a href="evals/Hale Teaching Eval - POL 051 (Fall 2018).pdf">University Course Evaluations</li></a>
-  <li><a href="code/Isaac Code - Week 4 Section.R">Sample Section R Code</a></li>
   <br style="line-height:0px;" />
   </ul></li>
 
@@ -340,7 +339,6 @@ Below you will find links containing syllabi, teaching evaluations, and (where a
   <ul>
   <li><a href="syllabi/TA_pol_051_2016.pdf">Syllabus (Bradford Jones)</a></li>
   <li><a href="evals/Hale Teaching Eval - POL 051 (Winter 2016).pdf">University Course Evaluations</li></a>
-  <li><a href="code/Isaac Code - Week 9 Section.R">Sample Section R Code</a></li>
   <br style="line-height:0px;" />
   </ul></li>
  
